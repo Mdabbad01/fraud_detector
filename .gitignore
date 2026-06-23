@@ -1,0 +1,41 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model Files
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# Outputs
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.pdf
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+
+data/creditcard.csv 
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Large Dataset (optional)
+# Uncomment if you don't want to upload dataset
+# data/creditcard.csv
